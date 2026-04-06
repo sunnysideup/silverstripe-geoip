@@ -1,24 +1,24 @@
 {
-    "name": "sunnysideup/geoip",
-    "description": "GeoIP module for SilverStripe.",
-    "type": "silverstripe-vendormodule",
-    "keywords": [
-        "silverstripe-labs",
-        "geoip"
-    ],
-    "authors": [
-        {
-            "name": "Sean Harvey",
-            "email": "sean@silverstripe.com"
-        }
-    ],
-    "require": {
-        "silverstripe/recipe-cms": "^4.0 || ^5.0"
-    },
-    "extra": [],
-    "autoload": {
-        "psr-4": {
-            "Sunnysideup\\Geoip\\": "src/"
-        }
+  "name": "sunnysideup/geoip",
+  "description": "GeoIP module for SilverStripe.",
+  "type": "silverstripe-vendormodule",
+  "keywords": [
+    "silverstripe-labs",
+    "geoip"
+  ],
+  "authors": [
+    {
+      "name": "Sean Harvey",
+      "email": "sean@silverstripe.com"
     }
+  ],
+  "require": {
+    "silverstripe/recipe-cms": "^4.0 || ^5.0"
+  },
+  "extra": [],
+  "autoload": {
+    "psr-4": {
+      "Sunnysideup\\Geoip\\": "src/"
+    }
+  }
 }
