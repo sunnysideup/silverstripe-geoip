@@ -406,7 +406,7 @@ class Geoip
     {
         global $ss_disableFeatures;
         if ($ss_disableFeatures['geoip']) {
-            return;
+            return null;
         }
         // sanity check for ip2country, to ensure that it is working as expected.
 
@@ -441,7 +441,7 @@ class Geoip
      */
     public static function countryCode2name(string $code)
     {
-        return isset(Geoip::$iso_3166_countryCodes[$code]) ? Geoip::$iso_3166_countryCodes[$code] : null;
+        return Geoip::$iso_3166_countryCodes[$code] ?? null;
     }
 
     /**
